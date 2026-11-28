@@ -2,7 +2,7 @@
 
 Backend for **Splitter**, a group expense-sharing application built with **Python, Django REST Framework, and PostgreSQL**. The React client lives in the [frontend repository](https://github.com/amanzx-git/expense-splitter-frontend).
 
-> **Status:** Active development. Production deployment is planned; a public production URL is not yet documented. The technical repository name remains `expense-splitter-backend`.
+> **Live application:** [Launch Splitter](https://expense.esplitter.workers.dev/)
 
 ## Start here
 
@@ -92,7 +92,7 @@ The product-facing name is **Splitter**. Existing API paths and internal Django 
 
 ## Deployment note
 
-Production configuration must be completed and verified before public launch: HTTPS, secure cookies, trusted origins, HSTS, real email delivery, restricted database access, backups, and correct host/CORS/CSRF settings. This README does **not** claim an existing AWS deployment or automated deployment pipeline.
+Production configuration should be verified for the deployed application: HTTPS, secure cookies, trusted origins, HSTS, real email delivery, restricted database access, backups, and correct host/CORS/CSRF settings. This README does **not** claim an existing AWS deployment or automated deployment pipeline.
 
 ## License
 
